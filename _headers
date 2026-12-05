@@ -1,0 +1,6 @@
+/exports/*.m3u
+  Content-Type: audio/x-mpegurl; charset=utf-8
+  X-Content-Type-Options: nosniff
+/exports/*.json
+  Content-Type: application/json; charset=utf-8
+  X-Content-Type-Options: nosniff

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · CrexiFy TV</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{min-height:100vh;display:grid;place-items:center}
+main{width:min(100%,410px);padding:24px}
+form{display:grid;gap:16px;padding:24px;border:1px solid var(--border);border-radius:12px;background:var(--panel)}
+form label{display:grid;gap:6px}
+#status:empty{display:none}
+</style>
+</head>
+<body>
+<main>
+<form id="login">
+<h1>CrexiFy TV</h1>
+<label>Username<input name="username" autocomplete="username" autocapitalize="none" required></label>
+<label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+<button class="primary" type="submit">Sign in</button>
+<p id="status" role="status"></p>
+<noscript>Enable JavaScript to sign in.</noscript>
+</form>
+</main>
+<script>
+const form = document.getElementById('login');
+const status = document.getElementById('status');
+const submit = form.querySelector('button');
+const decode = value => Uint8Array.from(atob(value), character => character.charCodeAt(0));
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (!globalThis.crypto?.subtle) {
+    status.textContent = 'Open this page over HTTPS to sign in.';
+    return;
+  }
+  if (submit.disabled) return;
+  submit.disabled = true;
+  status.textContent = 'Signing in…';
+  let page;
+  try {
+    const credentials = new FormData(form);
+    const material = await crypto.subtle.importKey('raw', new TextEncoder().encode(
+      credentials.get('username') + '\0' + credentials.get('password')
+    ), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey({
+      name: 'PBKDF2', salt: decode('Jn4VP2El/i48hlCUg/De0w=='), iterations: 600000, hash: 'SHA-256'
+    }, material, {name: 'AES-GCM', length: 256}, false, ['decrypt']);
+    page = await crypto.subtle.decrypt({
+      name: 'AES-GCM', iv: decode('brYXBDh8Lu7xj6qO')
+    }, key, decode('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'));
+  } catch {
+    status.textContent = 'Incorrect username or password.';
+    submit.disabled = false;
+    form.elements.password.focus();
+    return;
+  }
+  document.open();
+  document.write(new TextDecoder().decode(page));
+  document.close();
+});
+</script>
+</body>
+</html>

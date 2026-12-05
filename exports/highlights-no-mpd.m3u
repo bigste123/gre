@@ -1,0 +1,62 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/465/image/dark" group-title="UEFA Super Cup - Final",PSG vs Aston Villa · AQ
+https://cdn.videas.fr/v-medias/s5/hlsv1/4f/dc/4fdcde6d-3a66-424c-b375-f11425a6ba4a/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/465/image/dark" group-title="UEFA Super Cup - Final",PSG vs Aston Villa · HD
+https://img.refooty.com/m3u8/Paris_SG_v_Aston_Villa_2026_08_12.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · HIGHLIGHT HD
+https://img.refooty.com/m3u8/14695-0jol9m3u8-seboq.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · EXTENDED in En
+#EXTVLCOPT:http-referrer=https://fullmatchshows.embedseek.com
+#EXTHTTP:{"referer":"https://fullmatchshows.embedseek.com"}
+https://fullmatchshows.embedseek.com/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/W3uP8_7ZxzowsKEC64dIiw/5w3/zbxp13sq/nm83bi/tt/index-f1-v1-a1.m3u8?v=1766826492|referer=https://fullmatchshows.embedseek.com
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · 1st half
+https://soccerfull.net/hls/14686.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · 2nd half
+https://soccerfull.net/hls/14688.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · EXTRA TIME
+https://soccerfull.net/hls/14692.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · Ceremony
+https://soccerfull.net/hls/14693.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · EXTRA TIME in En
+#EXTVLCOPT:http-referrer=https://fullmatchshows.embedseek.com
+#EXTHTTP:{"referer":"https://fullmatchshows.embedseek.com"}
+https://fullmatchshows.embed4me.com/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/8kon_VPLxqEH2Tm3Gkx4WA/8q/zbxp13sq/i3spza/tt/index-f2-v1-a1.m3u8?v=1766826492|referer=https://fullmatchshows.embedseek.com
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · FULL MATCH
+https://soccerfull.net/hls/14694.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · FULL MATCH [FOX]
+#EXTVLCOPT:http-referrer=https://fullmatchshows.embedseek.com/
+#EXTHTTP:{"referer":"https://fullmatchshows.embedseek.com/"}
+https://fullmatchshows.embedseek.com/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/zAlCqma464ur6pHurvtQtw/bgm/h9k8s9gp/ufrjuc/tt/index-f1-v1-a1.m3u8?v=1766826492|referer=https://fullmatchshows.embedseek.com/
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · Half Time Show in En
+#EXTVLCOPT:http-referrer=https://fullmatchshows.embedseek.com
+#EXTHTTP:{"referer":"https://fullmatchshows.embedseek.com"}
+https://fullmatchshows.embedseek.com/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/49FS7I9-KPvuxh_XlH6b0w/mf/zbxp13sq/bngie8/tt/index-f1-v1-a1.m3u8?v=1766826492|referer=https://fullmatchshows.embedseek.com
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · Ceremony in En
+#EXTVLCOPT:http-referrer=https://fullmatchshows.embedseek.com
+#EXTHTTP:{"referer":"https://fullmatchshows.embedseek.com"}
+https://fullmatchshows.embed4me.com/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/cnf-GzLLcOFwn9Api_uAQQ/qu/h9k8s9gp/pakowj/tt/index-f1-v1-a1.m3u8?v=1766826492|referer=https://fullmatchshows.embedseek.com
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · FULL MATCH [AR]
+#EXTVLCOPT:http-referrer=https://fullmatchshows.embedseek.com/
+#EXTVLCOPT:http-origin=https://fullmatchshows.embedseek.com
+#EXTHTTP:{"referer":"https://fullmatchshows.embedseek.com/","origin":"https://fullmatchshows.embedseek.com"}
+https://saw.zenithcreativehub.space/v4/8q/a5zxj/index-f1-v1-a1.txt?k=2Q3RV347hICJ_rBdqCovLA&kx=1784530602?.m3u8|referer=https://fullmatchshows.embedseek.com/&origin=https://fullmatchshows.embedseek.com
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - Final",Argentina vs Spain · EXTRA TIME in AR
+#EXTVLCOPT:http-referrer=https://fullmatchshows.embedseek.com
+#EXTHTTP:{"referer":"https://fullmatchshows.embedseek.com"}
+https://fullmatchshows.embedseek.com/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/9iDe0tTOj2UzjWVEB0H5yA/5w3/h9k8s9gp/5pw1jz/tt/index-f1-v1-a1.m3u8?v=1766826492|referer=https://fullmatchshows.embedseek.com
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - 3rd Place",France vs England · HIGHLIGHT
+https://soccerfull.net/hls/14685.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - 3rd Place",France vs England · HIGHLIGHT HD
+https://img.refooty.com/m3u8/14685-R8HZT.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - 3rd Place",France vs England · 1st half
+https://img.refooty.com/m3u8/14680-l7mQz.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - 3rd Place",France vs England · 2nd half
+https://img.refooty.com/m3u8/14683-e5itY.m3u8
+#EXTINF:-1 tvg-logo="http://api.sofascore.com/api/v1/unique-tournament/16/image/dark" group-title="FIFA World Cup 26 - 3rd Place",France vs England · FULL MATCH
+https://soccerfull.net/hls/14684.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Asia-Cup,-2025-(1).png" group-title="ACC MEN'S ASIA CUP 2025",Pakistan vs India · Link 1
+https://cdn01isb.tamashaweb.com:8087/hls/106441/FbXkzvpKE63/smil:mpfour.smil/360p.mp4_chunk.m3u8?nimblesessionid=56228757&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjMvMjAyNiAyOjM1OjI2IFBNJmhhc2hfdmFsdWU9NFpabVAvSEVueVpBTldnVWFVaFpOQT09JnZhbGlkbWludXRlcz02MA==
+#EXTINF:-1 tvg-logo="https://traveltradejournal.com/wp-content/uploads/2026/01/ICC-announces-official-travel-agents-for-Mens-T20-World-Cup-2026.jpg" group-title="ICC MEN'S T20 WORLD CUP 2026 | FINAL",India vs New Zealand · Link 1
+https://cdn03lhr.tamashaweb.com:8087/hls/106543/FwtSXP6elSH/smil:mpfour.smil/18.mp4_chunk.m3u8?nimblesessionid=66274317&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjMvMjAyNiAyOjQ2OjUwIFBNJmhhc2hfdmFsdWU9ZmNFTHI3UjBmK3JWV0NNVDQ4SCtIUT09JnZhbGlkbWludXRlcz02MA==
+#EXTINF:-1 tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="LaLiga",Real Racing Club vs Levante UD · Link 1
+http://no.link
